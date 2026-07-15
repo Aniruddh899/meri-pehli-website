@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul class="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <h1>Mujhse Sampark Karein</h1>
+    </header>
+
+    <div class="main-container">
+        <div class="content-box">
+            <h2>Sandesh bhejein</h2>
+            <form id="myContactForm" class="contact-form">
+                <label>Naam:</label><br>
+                <input type="text" name="name" placeholder="Apna naam likhein"><br><br>
+                
+                <label>Email:</label><br>
+                <input type="email" name="email" placeholder="Apna email likhein"><br><br>
+                
+                <label>Sandesh (Message):</label><br>
+                <textarea name="message" rows="4" placeholder="Kuch likhein..."></textarea><br><br>
+                
+                <button type="submit">Submit Karein</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Meri Website. Sabhi adhikar surakshit hain.</p>
+    </footer>
+
+    <script>
+        const form = document.getElementById('myContactForm');
+        form.addEventListener('submit', function(event) {
+            event.preventDefault(); 
+            let naam = document.querySelector('input[name="name"]').value;
+            let message = document.querySelector('textarea[name="message"]').value;
+
+            if (naam === "" || message === "") {
+                alert('Kripya apna Naam aur Message zaroor bharein!');
+            } else {
+                alert('Dhanyawad ' + naam + ', aapka sandesh bhej diya gaya hai!');
+                form.reset(); 
+            }
+        });
+    </script>
+</body>
+</html>
